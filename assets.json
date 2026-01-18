@@ -1,0 +1,13 @@
+{
+    "prefix": "darat_",
+    "path": "assets/sprites/darat/",
+    "files": [
+        { "type": "image", "name": "gajah" },
+        { "type": "image", "name": "beruang" },
+        { "type": "image", "name": "jerapah" },
+        { "type": "image", "name": "kuda nil" },
+        { "type": "image", "name": "kura kura" },
+        { "type": "image", "name": "rubah" },
+        { "type": "image", "name": "singa" }
+    ]
+}
